@@ -4,4 +4,4 @@ Welcome to the NWeaponRe wiki!
 
 ## 锻造
 
-https://github.com/Mcayear/NWeaponRe/wiki/_%E9%94%BB%E9%80%A0
+[文档](https://github.com/Mcayear/NWeaponRe/wiki/_zh_cn 锻造)
