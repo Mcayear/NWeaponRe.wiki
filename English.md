@@ -28,9 +28,9 @@ Welcome to the NWeaponRe wiki!
 
 [Documentation](https://github.com/Mcayear/NWeaponRe/wiki/_锻造)
 
-## Enhancement
+## Strength
 
-## Finishing
+## Seiko
 
 ## Gems
 
