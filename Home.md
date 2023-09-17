@@ -7,7 +7,7 @@ Welcome to the NWeaponRe wiki!
 
 | 插件名 | 下载地址 | 是否必须 | 解释 |
 |-------|-------|------|-------|
-| NJSUtil | 下载 | ○ | 提供 YAMLtoJSON、浮空字、箱子UI 支持 |
+| NJSUtil | [下载](https://pan.vusv.cn/AliyunDrive/pnx/plugins/NJSUtil-1.0-SNAPSHOT.jar) | ○ | 提供 YAMLtoJSON、浮空字、箱子UI 支持 |
 | LLSELib | [下载](https://github.com/PowerNukkitX/LLSE-Lib/releases/latest) | ○ | 提供更简洁的方法 |
 | FakeInventories | [下载](https://github.com/CloudburstMC/FakeInventories/releases/latest) | ○ | 作为 NJSUtil 的硬依赖 |
 | MagicItem | [下载](https://ayear.lanzouo.com/iqhUW00152xc) | x | 无需保存nbt，使用 `mi@xxx` 直接加载魔法物品 |
